@@ -256,3 +256,77 @@
 {"id": "mw_adv_001", "utterance": "Mất bao lâu để Duky AI render xong một video?", "intent": "marketing_workflow", "preset": "video", "entities": {"tool": "marketing_workflow", "action": "hỏi_thời_gian_render"}}
 {"id": "mw_adv_002", "utterance": "Làm video bán đồ ăn thì nên chọn tone kịch bản nào?", "intent": "marketing_workflow", "preset": "video", "entities": {"tool": "marketing_workflow", "action": "gợi_ý_tone", "category": "đồ_ăn"}}
 {"id": "mw_adv_003", "utterance": "Tôi bán thực phẩm chức năng, AI có viết kịch bản tránh vi phạm chính sách được không?", "intent": "marketing_workflow", "preset": "video", "entities": {"tool": "marketing_workflow", "action": "hỏi_chính_sách", "category": "tpcn"}}
+{"id": "access_mw_001", "utterance": "Vào đâu để dùng Marketing Workflow?", "intent": "marketing_workflow", "preset": "video", "entities": {"tool": "marketing_workflow", "action": "truy_cập"}}
+{"id": "access_mw_002", "utterance": "Link Marketing Workflow ở đâu?", "intent": "marketing_workflow", "preset": "video", "entities": {"tool": "marketing_workflow", "action": "truy_cập"}}
+{"id": "access_tts_001", "utterance": "Tìm Text-to-Speech ở đâu?", "intent": "tts", "preset": "general", "entities": {"tool": "tts", "action": "truy_cập"}}
+{"id": "access_vc_001", "utterance": "Làm sao để vào phần Voice Clone?", "intent": "voice_clone", "preset": "general", "entities": {"tool": "tts", "action": "truy_cập"}}
+{"id": "face_swap_001", "utterance": "Tôi muốn ghép mặt mình vào ảnh người khác", "intent": "face_swap", "entities": {"tool": "face_swap", "action": "ghép_mặt"}}
+{"id": "face_swap_002", "utterance": "Làm sao dùng tính năng hoán đổi khuôn mặt?", "intent": "face_swap", "entities": {"tool": "face_swap", "action": "hỏi_cách_dùng"}}
+{"id": "inpainting_001", "utterance": "Tôi muốn sửa một vùng nhỏ trên ảnh", "intent": "inpainting", "entities": {"tool": "inpainting", "action": "chỉnh_sửa_vùng"}}
+{"id": "inpainting_002", "utterance": "Làm sao để xóa hoặc vẽ lại một chi tiết trong ảnh?", "intent": "inpainting", "entities": {"tool": "inpainting", "action": "vẽ_lại"}}
+{"id": "bg_removal_001", "utterance": "Tôi muốn xóa nền ảnh sản phẩm", "intent": "background_removal", "entities": {"tool": "background_removal", "action": "tách_nền"}}
+{"id": "bg_removal_002", "utterance": "Công cụ tách phông xanh ở đâu?", "intent": "background_removal", "entities": {"tool": "background_removal", "action": "xóa_nền"}}
+{"id": "studio_bongda_001", "utterance": "Cho tôi làm cầu thủ bóng đá", "intent": "studio_bongda", "entities": {"tool": "studio_bongda", "action": "hóa_thân"}}
+{"id": "studio_chibi_001", "utterance": "Tạo ảnh chibi hoodie gấu", "intent": "studio_chibi", "entities": {"tool": "studio_chibi", "action": "tạo_ảnh"}}
+{"id": "studio_cosplay_001", "utterance": "Cosplay Gojo Satoru", "intent": "studio_cosplay", "entities": {"tool": "studio_cosplay", "action": "cosplay"}}
+{"id": "studio_demonslayer_001", "utterance": "Hóa thân thành Tanjiro", "intent": "studio_demonslayer", "entities": {"tool": "studio_demonslayer", "action": "hóa_thân"}}
+{"id": "studio_khmer_001", "utterance": "Mặc đồ truyền thống Khmer", "intent": "studio_khmer", "entities": {"tool": "studio_khmer", "action": "trang_phục"}}
+{"id": "studio_lienquan_001", "utterance": "Ghép mặt vào tướng Liên Quân", "intent": "studio_lienquan", "entities": {"tool": "studio_lienquan", "action": "nhập_vai"}}
+{"id": "studio_makeup_001", "utterance": "Trang điểm nghệ thuật kiểu Hàn", "intent": "studio_makeup", "entities": {"tool": "studio_makeup", "action": "makeup"}}
+{"id": "virtual_kol_001", "utterance": "Tôi muốn tạo một KOL ảo", "intent": "virtual_kol", "entities": {"tool": "virtual_kol", "action": "tạo_kol"}}
+{"id": "virtual_kol_002", "utterance": "Làm sao để thiết kế nhân vật AI?", "intent": "virtual_kol", "entities": {"tool": "virtual_kol", "action": "thiết_kế_nhân_vật"}}
+{"id": "virtual_kol_003", "utterance": "Công cụ tạo người mẫu ảo ở đâu?", "intent": "virtual_kol", "entities": {"tool": "virtual_kol", "action": "truy_cập"}}
+{"id": "virtual_kol_004", "utterance": "Cho tôi xem danh sách KOL tôi đã tạo", "intent": "virtual_kol", "entities": {"tool": "virtual_kol", "action": "xem_danh_sách"}}
+{"id": "virtual_kol_005", "utterance": "Tìm lại nhân vật AI của tôi ở đâu?", "intent": "virtual_kol", "entities": {"tool": "virtual_kol", "action": "quản_lý_tài_sản"}}
+{"id": "video_grok_001", "utterance": "Tôi muốn tạo video nhanh bằng Grok AI", "intent": "video_grok", "entities": {"tool": "video_grok", "action": "tạo_video"}}
+{"id": "video_grok_002", "utterance": "Làm video từ ảnh bằng Grok AI tốn bao nhiêu credit?", "intent": "video_grok", "entities": {"tool": "video_grok", "action": "hỏi_giá"}}
+{"id": "video_seedance_remix_001", "utterance": "Cách dùng Seedance Remix để làm video mượt?", "intent": "seedance_remix", "entities": {"tool": "seedance_remix", "action": "hướng_dẫn"}}
+{"id": "video_seedance_remix_002", "utterance": "Tạo video 12 giây bằng Seedance Remix", "intent": "seedance_remix", "entities": {"tool": "seedance_remix", "duration": "12s"}}
+{"id": "video_seedance_001", "utterance": "Tôi muốn nối 2 ảnh thành video bằng Seedance 2.0", "intent": "seedance", "entities": {"tool": "seedance", "action": "morphing"}}
+{"id": "video_veo3_001", "utterance": "Làm sao tạo video 4K bằng Veo 3 Pipeline?", "intent": "veo3", "entities": {"tool": "veo3", "quality": "4k"}}
+{"id": "video_replace_model_fashion_001", "utterance": "Thay người mẫu khác vào clip review quần áo", "intent": "replace_model_fashion", "entities": {"tool": "replace_model_fashion", "ngành": "thời_trang"}}
+{"id": "video_replace_model_fashion_002", "utterance": "Đổi mặt người mẫu trong video thời trang", "intent": "replace_model_fashion", "entities": {"tool": "replace_model_fashion", "action": "đổi_mặt"}}
+{"id": "video_021", "utterance": "Làm sao tạo video nhảy tập thể cho nhóm người từ ảnh?", "intent": "multi_person_dance", "entities": {"tool": "multi_person_dance", "action": "nhảy_tập_thể"}}
+{"id": "video_022", "utterance": "Tôi muốn thay đổi quần áo cho người mẫu ngay trong clip video", "intent": "outfit_swap_video", "entities": {"tool": "outfit_swap_video", "action": "đổi_đồ_video"}}
+{"id": "video_023", "utterance": "Làm nét video bị mờ hoặc nâng cấp video lên Full HD", "intent": "upscale_video", "entities": {"tool": "upscale_video", "action": "làm_nét_video"}}
+{"id": "video_024", "utterance": "Lồng tiếng mới cho video và khớp khẩu hình miệng nhân vật", "intent": "voice_dub_lipsync", "entities": {"tool": "voice_dub_lipsync", "action": "lồng_tiếng_lipsync"}}
+{"id": "video_025", "utterance": "Tạo video 15 giây mượt mà nhất bằng model Omni", "intent": "seedance_omni", "entities": {"tool": "seedance_omni", "duration": "15s"}}
+{"id": "virtual_kol_006", "utterance": "Dùng AI mô tả ngoại hình để tạo nhân vật KOL ảo", "intent": "virtual_kol", "entities": {"tool": "virtual_kol", "action": "mô_tả_bằng_ai"}}
+{"id": "solution_pod_002", "utterance": "Tạo mockup 3D cho áo thun và cốc để bán trên Etsy", "intent": "solution_pod", "entities": {"tool": "product_mockup", "platform": "etsy"}}
+{"id": "studio_lienquan_002", "utterance": "Cho tôi hóa thân thành tướng Yorn trong Liên Quân", "intent": "studio_lienquan", "entities": {"tool": "studio_lienquan", "hero": "yorn"}}
+{"id": "mw_tech_001", "utterance": "Làm sao để AI không vẽ mỗi cảnh một người khác nhau?", "intent": "marketing_workflow", "entities": {"action": "hỏi_character_consistency", "feature": "visual_dna"}} 
+{"id": "mw_tech_002", "utterance": "Dán link Shopee vào đâu để AI tự lấy thông tin sản phẩm?", "intent": "marketing_workflow", "entities": {"action": "shopee_scrape", "tool": "scrape_product"}} 
+{"id": "mw_tech_003", "utterance": "Tôi muốn tự sửa kịch bản chứ không muốn AI chạy tự động", "intent": "marketing_workflow", "entities": {"action": "manual_override", "mode": "manual"}} 
+{"id": "mw_tech_004", "utterance": "Ảnh phụ subscene dùng để làm gì trong storyboard?", "intent": "marketing_workflow", "entities": {"feature": "subscene", "action": "kéo_dài_video"}} 
+{"id": "mw_tech_005", "utterance": "Làm sao để miệng nhân vật khớp với lời thoại voiceover?", "intent": "marketing_workflow", "entities": {"feature": "voiceover_sync", "action": "khớp_khẩu_hình"}} 
+{"id": "vid_app_001", "utterance": "Tôi muốn nối ảnh đầu và ảnh cuối thành clip mượt mà", "intent": "seedance", "entities": {"tool": "seedance", "action": "morphing"}}
+{"id": "vid_app_002", "utterance": "Làm sao tạo video chất lượng 4K bằng Veo 3?", "intent": "veo3", "entities": {"tool": "veo3", "quality": "4k"}}
+{"id": "vid_app_003", "utterance": "Cách thay thế người mẫu trong video review có sẵn", "intent": "copy_motion_video", "entities": {"tool": "copy_motion_video", "action": "thay_nhân_vật"}}
+{"id": "vid_app_004", "utterance": "Làm nét video bị vỡ hoặc mờ bằng AI", "intent": "upscale_video", "entities": {"tool": "upscale_video", "action": "tăng_độ_nét"}}
+{"id": "vid_app_005", "utterance": "Tạo video 12 giây bằng model Remix", "intent": "seedance_remix", "entities": {"tool": "seedance_remix", "duration": "12s"}}
+{"id": "sol_pod_001", "utterance": "Tôi muốn xuất file 300 DPI để in áo thun bán Etsy", "intent": "solution_pod", "entities": {"industry": "pod", "quality": "300_dpi", "platform": "etsy"}}
+{"id": "sol_kol_001", "utterance": "Thiết kế một nhân vật AI làm đại diện thương hiệu", "intent": "virtual_kol", "entities": {"tool": "virtual_kol_builder", "action": "tạo_nhân_vật"}}
+{"id": "sol_brand_001", "utterance": "Cần bộ nhận diện thương hiệu gồm logo và poster 30 ngày", "intent": "solution_branding", "entities": {"industry": "branding", "action": "nhận_diện_thương_hiệu"}}
+{"id": "sol_pod_002", "utterance": "Làm thế nào để tạo mock-up 3D cho sản phẩm của tôi?", "intent": "product_mockup", "entities": {"tool": "product_mockup", "action": "tạo_mockup"}}
+{"id": "sol_kol_002", "utterance": "Cho tôi biết cách tạo KOL ảo với ngoại hình đẹp nhất", "intent": "virtual_kol", "entities": {"tool": "virtual_kol_builder", "action": "tạo_kol"}}
+{"id": "sol_brand_002", "utterance": "Tôi cần làm một bộ nhận diện thương hiệu hoàn chỉnh", "intent": "solution_branding", "entities": {"tool": "branding_kit_ai", "action": "tạo_bộ_nhận_diện"}}
+{"id": "policy_001", "utterance": "Nếu video render bị lỗi tôi có được trả lại tiền không?", "intent": "pricing", "entities": {"action": "hoàn_credit", "condition": "lỗi_hệ_thống"}}
+{"id": "policy_002", "utterance": "Gói Pro năm thì tạo được khoảng bao nhiêu video ngắn?", "intent": "pricing", "entities": {"plan": "pro_năm", "action": "ước_tính_sản_lượng"}}
+{"id": "policy_003", "utterance": "Dùng model Pro tốn bao nhiêu credit so với V3?", "intent": "pricing", "entities": {"action": "so_sánh_chi_phí", "model": "pro_vs_v3"}}
+{"id": "ai_nang_nguc_intent_001", "utterance": "Tôi muốn vòng 1 to và căng hơn trong ảnh", "intent": "ai_nang_nguc", "entities": {"tool": "ai_nang_nguc", "action": "chỉnh_sửa"}}
+{"id": "ai_nang_nguc_intent_002", "utterance": "Làm sao dùng tool nâng ngực AI của Duky?", "intent": "ai_nang_nguc", "entities": {"tool": "ai_nang_nguc", "action": "hướng_dẫn"}}
+{"id": "ai_chinh_sua_anh_intent_001", "utterance": "Tôi muốn sửa bức ảnh này bằng cách nhập yêu cầu văn bản", "intent": "ai_chinh_sua_anh", "entities": {"tool": "ai_chinh_sua_anh", "action": "edit_by_prompt"}}
+{"id": "ai_chinh_sua_anh_intent_002", "utterance": "Làm sao để AI thêm cái kính vào ảnh của tôi?", "intent": "ai_chinh_sua_anh", "entities": {"tool": "ai_chinh_sua_anh", "action": "add_object"}}
+{"id": "ai_chinh_sua_anh_intent_003", "utterance": "Link tool chỉnh sửa ảnh bằng câu lệnh ở đâu?", "intent": "ai_chinh_sua_anh", "entities": {"tool": "ai_chinh_sua_anh", "action": "truy_cập"}}
+{"id": "ai_lam_net_anh_intent_001", "utterance": "Ảnh của tôi bị mờ quá, có cách nào làm nét lên 2K không?", "intent": "ai_lam_net_anh", "entities": {"tool": "ai_lam_net_anh", "action": "upscale_2k"}}
+{"id": "ai_lam_net_anh_intent_002", "utterance": "Làm sao để dùng tool làm nét ảnh của Duky AI?", "intent": "ai_lam_net_anh", "entities": {"tool": "ai_lam_net_anh", "action": "hướng_dẫn"}}
+{"id": "ai_lam_net_anh_intent_003", "utterance": "Tôi muốn tăng độ phân giải cho bức ảnh cũ này", "intent": "ai_lam_net_anh", "entities": {"tool": "ai_lam_net_anh", "action": "tăng_độ_phân_giải"}}
+{"id": "ai_tao_anh_sieu_nhanh_intent_001", "utterance": "Tôi muốn tạo ảnh thật nhanh, không muốn chờ đợi lâu", "intent": "ai_tao_anh_sieu_nhanh", "entities": {"tool": "ai_tao_anh_sieu_nhanh", "action": "fast_gen"}}
+{"id": "ai_tao_anh_sieu_nhanh_intent_002", "utterance": "Cách dùng tool tạo ảnh siêu nhanh của Duky AI?", "intent": "ai_tao_anh_sieu_nhanh", "entities": {"tool": "ai_tao_anh_sieu_nhanh", "action": "hướng_dẫn"}}
+{"id": "ai_tao_anh_sieu_nhanh_intent_003", "utterance": "Link tool tạo ảnh tức thì ở đâu?", "intent": "ai_tao_anh_sieu_nhanh", "entities": {"tool": "ai_tao_anh_sieu_nhanh", "action": "truy_cập"}}
+{"id": "my_library_intent_001", "utterance": "Tôi muốn xem lại các bức ảnh tôi đã tạo lúc nãy", "intent": "my_library", "entities": {"asset": "photos", "action": "view_history"}}
+{"id": "my_library_intent_002", "utterance": "Video tôi làm xong rồi thì vào đâu để tải về?", "intent": "my_library", "entities": {"asset": "videos", "action": "download"}}
+{"id": "my_library_intent_003", "utterance": "Cho tôi link vào thư viện cá nhân của tôi", "intent": "my_library", "entities": {"tool": "my_assets", "action": "truy_cập"}}
+{"id": "user_profile_intent_001", "utterance": "Tôi muốn kiểm tra xem tài khoản còn bao nhiêu credit", "intent": "user_profile", "entities": {"action": "check_balance", "field": "credits"}}
+{"id": "user_profile_intent_002", "utterance": "Làm sao để nâng cấp tài khoản lên bản Pro?", "intent": "user_profile", "entities": {"action": "upgrade", "plan": "pro"}}
+{"id": "user_profile_intent_003", "utterance": "Link trang thông tin cá nhân của tôi ở đâu?", "intent": "user_profile", "entities": {"tool": "profile", "action": "truy_cập"}}
